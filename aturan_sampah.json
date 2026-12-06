@@ -1,0 +1,27 @@
+{
+  "organik": {
+    "contoh": ["sisa makanan", "daun", "kulit buah"],
+    "penanganan": "Olah menjadi kompos atau pakan maggot.",
+    "tempat_sampah": "hijau"
+  },
+  "anorganik": {
+    "contoh": ["botol plastik", "kaleng", "kertas", "kaca"],
+    "penanganan": "Bersihkan, pilah, lalu kirim ke bank sampah atau daur ulang.",
+    "tempat_sampah": "kuning"
+  },
+  "b3": {
+    "contoh": ["baterai", "lampu", "obat kedaluwarsa"],
+    "penanganan": "Jangan dicampur sampah biasa. Serahkan ke titik pengumpulan B3.",
+    "tempat_sampah": "merah"
+  },
+  "residu": {
+    "contoh": ["popok", "puntung rokok", "kemasan multilapis kotor"],
+    "penanganan": "Tidak dapat didaur ulang, buang ke TPA.",
+    "tempat_sampah": "abu-abu"
+  },
+  "bukan_sampah": {
+    "contoh": [],
+    "penanganan": "Objek tidak terdeteksi sebagai sampah.",
+    "tempat_sampah": null
+  }
+}
