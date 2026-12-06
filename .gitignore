@@ -1,0 +1,11 @@
+data/multitrash_crops/
+data/multitrash_raw/
+src/model/*.keras
+src/model/*.onnx
+src/model/saved_model/
+app/api/config.php
+app/uploads/*
+.env
+.DS_Store
+__pycache__/
+*.pyc
